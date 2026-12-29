@@ -4,7 +4,6 @@ A professional, high-performance E-Commerce Admin Dashboard built with **React.j
 
 Designed specifically as an authentic, real-world SaaS portfolio project for e-commerce store operations, inventory management, order processing, and revenue analytics.
 
-![StorePulse Preview](https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&auto=format&fit=crop&q=80)
 
 ---
 
@@ -199,7 +198,4 @@ For quick evaluation, click the **"One-Click Demo Admin Login"** button on the L
    - If you reload the page, all your custom changes remain intact!
    - Need to start fresh? Go to **Settings** and click **"Reset All Demo Data"** to restore original live data.
 
----
 
-## 📄 License
-This project is open-source and available under the MIT License.
