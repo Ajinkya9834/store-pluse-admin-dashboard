@@ -139,15 +139,15 @@ export const LoginPage = () => {
             <div className="absolute inset-0 flex items-center">
               <div className="w-full border-t border-slate-200" />
             </div>
-            <div className="relative flex justify-center text-xs uppercase">
+            {/* <div className="relative flex justify-center text-xs uppercase">
               <span className="bg-white px-3 text-slate-400 font-semibold tracking-wider">
                 Instant Portfolio Access
               </span>
-            </div>
+            </div> */}
           </div>
 
           {/* 1-Click Demo Login */}
-          <Button
+          {/* <Button
             type="button"
             variant="secondary"
             size="md"
@@ -156,7 +156,7 @@ export const LoginPage = () => {
             className="w-full border border-slate-200 hover:border-indigo-200 hover:bg-indigo-50/50 hover:text-indigo-700 text-slate-700"
           >
             One-Click Demo Admin Login
-          </Button>
+          </Button> */}
 
           {/* Feature indicators */}
           <div className="mt-6 pt-5 border-t border-slate-100 grid grid-cols-2 gap-2 text-[11px] text-slate-500">
